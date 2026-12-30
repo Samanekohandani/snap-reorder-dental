@@ -134,8 +134,10 @@ if role == "Clinic":
             if result.get("image_quality") == "blurry":
                 st.warning("The photo looks blurry; please check each line.")
             meta = []
-            if result.get("seconds") is not None: meta.append(f"{result['seconds']} s")
-            if result.get("demo"): meta.append("recorded result")
+            if result.get("demo"):
+                meta.append("recorded result (demo mode, no API call)")
+            elif result.get("seconds") is not None:
+                meta.append(f"{result['seconds']} s")
             st.caption(" · ".join(meta))
 
             table = lines_to_table(result)

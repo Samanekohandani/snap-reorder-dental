@@ -2,6 +2,8 @@
 
 **A dental clinic photographs an empty box or a supply shelf, or types what it needs. Snap & Reorder finds the matching products in the distributor's catalog, suggests in-stock alternatives, and sends a reorder request after a person approves it.**
 
+**Live demo:** [snap-reorder-dental.streamlit.app](https://snap-reorder-dental.streamlit.app) (demo mode: replays recorded results for the sample photos, no API key or sign-in needed)
+
 Built as a portfolio project for a B2B dental supply distributor. All products, brands, prices and photos are synthetic.
 
 ![Clinic view: one shelf photo becomes a priced reorder list](docs/images/clinic_reorder.jpg)
