@@ -17,6 +17,7 @@ st.set_page_config(page_title="Snap & Reorder", page_icon="🦷", layout="wide")
 ORDERS_DIR.mkdir(parents=True, exist_ok=True)
 LOG = ORDERS_DIR / "requests.jsonl"
 SAMPLES = sorted((DATA / "test_images").glob("*.png"))
+DOCS_IMG = Path(__file__).resolve().parent / "docs" / "images"
 
 STATUS_LABEL = {
     "ok": "✅ Ready",
@@ -41,6 +42,9 @@ def read_log() -> pd.DataFrame:
 def send_to_n8n(order: dict) -> str:
     url = os.getenv("N8N_WEBHOOK_URL")
     if not url:
+        if demo_mode():
+            return ("Saved in this demo. In the live version this order goes to n8n, which emails the sales team "
+                    "and adds a row to Google Sheets (see 'About this project' above).")
         return "Saved locally (set N8N_WEBHOOK_URL to notify the sales team)."
     import urllib.request
     req = urllib.request.Request(url, data=json.dumps(order).encode(), headers={"Content-Type": "application/json", "User-Agent": "snap-reorder/1.0"})
@@ -86,6 +90,30 @@ with st.sidebar:
     st.divider()
     st.caption("All products and photos in this demo are synthetic.")
 
+
+# ---------------- about this project ----------------
+REPO = "https://github.com/Samanekohandani/snap-reorder-dental"
+with st.expander("ℹ️ About this project: how it works", expanded=demo_mode()):
+    st.markdown(f"""
+**Snap & Reorder** helps a dental clinic reorder supplies from its distributor.
+Staff photograph an empty box or a shelf, or type what they need, and get a priced reorder list
+built from the distributor's catalog.
+
+1. **Read**: Claude (vision-language model) lists each product in the photo: brand, type, size, pack, printed code.
+2. **Match**: each item is matched to a real catalog product, by printed code first, then by attributes.
+   Other brands are mapped to the distributor's equivalent. Claude can only pick products that exist in the catalog.
+3. **Plan**: out-of-stock items get an in-stock alternative, and quantities are suggested.
+4. **Approve**: staff edit the list and approve. Nothing is ordered without a person's approval.
+5. **Notify**: in the live version, an **n8n** workflow emails the sales team and adds the order to **Google Sheets**.
+6. **Insight**: a sales dashboard (switch *View as* in the sidebar) shows competitor brands seen in clinics.
+
+**This demo** replays results recorded earlier with Claude for 35 sample photos, so it needs no API key and costs nothing.
+Email and Google Sheets are not connected here; the screenshots below show them working in the live version.
+All products, brands and photos are synthetic. Code, test results and design notes: [GitHub]({REPO})
+""")
+    c1, c2 = st.columns([1, 1.4])
+    c1.image(str(DOCS_IMG / "n8n_workflow.png"), caption="n8n workflow that runs after approval")
+    c2.image(str(DOCS_IMG / "google_sheets_log.png"), caption="Each approved order is logged in Google Sheets")
 
 # ---------------- clinic view: reorder ----------------
 if role == "Clinic":

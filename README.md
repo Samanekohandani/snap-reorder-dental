@@ -70,6 +70,16 @@ Evaluated on 35 synthetic photos (30 single boxes, 5 shelves) containing 48 prod
 
 Full per-item results: [`data/eval_results.csv`](data/eval_results.csv) · summary: [`data/eval_summary.json`](data/eval_summary.json)
 
+## After approval: n8n, email and Google Sheets
+
+When a clinic approves a request, the app sends it to an n8n webhook. The workflow formats the order, emails the sales team (line items, total, and any items that need follow-up) and appends one row to a Google Sheet.
+
+![n8n workflow](docs/images/n8n_workflow.png)
+
+![Order logged in Google Sheets](docs/images/google_sheets_log.png)
+
+The public demo is not connected to n8n, so approving an order there does not send email or write to the sheet.
+
 ## Sales dashboard
 
 The distributor's sales team sees which other brands clinics photograph (a sign of purchases made elsewhere) and which requests the catalog could not fill.
