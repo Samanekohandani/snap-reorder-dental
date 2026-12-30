@@ -1,0 +1,53 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "fine",
+     "flavor": "mint"
+    },
+    "pack_size": 200,
+    "product_code": "CL-25713",
+    "boxes_visible": 1,
+    "confidence": "high",
+    "evidence": "\"Prophy paste cups\" / \"fine grit, mint\" / \"200 cups\" / \"CL-25713\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1066",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-25713 matches Clinix prophy paste cups, fine grit, mint.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1066",
+    "brand": "Clinix",
+    "mfr_code": "CL-25713",
+    "category": "prophy_paste",
+    "name": "Clinix prophy paste cups, fine grit, mint",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "fine",
+     "flavor": "mint"
+    },
+    "price_cad": 22.38,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 195
+ },
+ "seconds": 1.0
+}

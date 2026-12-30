@@ -1,0 +1,50 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "DENTRA",
+    "category": "saliva_ejectors",
+    "attributes": {
+     "color": "clear/white"
+    },
+    "pack_size": 100,
+    "product_code": "DE-16057",
+    "confidence": "high",
+    "evidence": "\"DENTRA\" header; \"Saliva ejectors\"; \"clear/white tip\"; \"100 ejectors\"; \"DE-16057\" under barcode",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1117",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code DE-16057 matches Dentra saliva ejectors, clear/white tip.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1117",
+    "brand": "Dentra",
+    "mfr_code": "DE-16057",
+    "category": "saliva_ejectors",
+    "name": "Dentra saliva ejectors, clear/white tip",
+    "pack_size": 100,
+    "unit": "ejectors",
+    "attributes": {
+     "color": "clear/white"
+    },
+    "price_cad": 6.31,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 195
+ },
+ "seconds": 1.5
+}

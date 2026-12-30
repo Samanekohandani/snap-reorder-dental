@@ -1,0 +1,5 @@
+anthropic>=0.40
+pandas>=2.0
+streamlit>=1.35
+plotly>=5.20
+pillow>=10.0

@@ -1,0 +1,197 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "VERTEX DENTAL",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "cherry"
+    },
+    "pack_size": 200,
+    "product_code": "VE-27771",
+    "confidence": "high",
+    "evidence": "\"Prophy paste cups\" / \"coarse grit, cherry\" / \"200 cups\" / VE-27771",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1075",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same grit: coarse, flavor: cherry.",
+    "options": [
+     {
+      "sku": "SKU-1076",
+      "brand": "Dentra",
+      "name": "Dentra prophy paste cups, coarse grit, cherry",
+      "pack_size": 200,
+      "price_cad": 25.54,
+      "in_stock": true,
+      "attributes": {
+       "grit": "coarse",
+       "flavor": "cherry"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1075",
+    "brand": "Medivo",
+    "mfr_code": "ME-81200",
+    "category": "prophy_paste",
+    "name": "Medivo prophy paste cups, coarse grit, cherry",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "cherry"
+    },
+    "price_cad": 21.73,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "PROCHOICE",
+    "category": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "purple",
+     "size": "L"
+    },
+    "pack_size": 100,
+    "product_code": "PR-14117",
+    "confidence": "high",
+    "evidence": "\"Latex exam gloves\" / \"purple, powder-free\" / \"size L\" / \"100 gloves\" / PR-14117",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1046",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code PR-14117 matches ProChoice latex exam gloves, purple, powder-free, size L.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1046",
+    "brand": "ProChoice",
+    "mfr_code": "PR-14117",
+    "category": "gloves",
+    "name": "ProChoice latex exam gloves, purple, powder-free, size L",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "purple",
+     "size": "L"
+    },
+    "price_cad": 9.61,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "S"
+    },
+    "pack_size": 100,
+    "product_code": "CL-98696",
+    "confidence": "high",
+    "evidence": "\"Nitrile exam gloves\" / \"blue, powder-free\" / \"size S\" / \"100 gloves\" / CL-98696",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1002",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-98696 matches Clinix nitrile exam gloves, blue, powder-free, size S.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1002",
+    "brand": "Clinix",
+    "mfr_code": "CL-98696",
+    "category": "gloves",
+    "name": "Clinix nitrile exam gloves, blue, powder-free, size S",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "S"
+    },
+    "price_cad": 12.19,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "MEDIVO",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "purple",
+     "size": "M"
+    },
+    "pack_size": 100,
+    "product_code": "ME-59735",
+    "confidence": "high",
+    "evidence": "\"Nitrile exam gloves\" / \"purple, powder-free\" / \"size M\" / \"100 gloves\" / ME-59735",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1018",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code ME-59735 matches Medivo nitrile exam gloves, purple, powder-free, size M.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1018",
+    "brand": "Medivo",
+    "mfr_code": "ME-59735",
+    "category": "gloves",
+    "name": "Medivo nitrile exam gloves, purple, powder-free, size M",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "purple",
+     "size": "M"
+    },
+    "price_cad": 9.98,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 566
+ },
+ "seconds": 2.0
+}

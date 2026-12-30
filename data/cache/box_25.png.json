@@ -1,0 +1,62 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "Vertex Dental",
+    "category": "composite",
+    "attributes": {
+     "shade": "A2"
+    },
+    "pack_size": 1,
+    "product_code": "VE-57303",
+    "confidence": "high",
+    "evidence": "VERTEX DENTAL label: 'Universal composite', 'shade A2, 4 g syringe', '1 syringe', barcode text 'VE-57303'",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1079",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same shade: A2.",
+    "options": [
+     {
+      "sku": "SKU-1080",
+      "brand": "Clinix",
+      "name": "Clinix universal composite, shade A2, 4 g syringe",
+      "pack_size": 1,
+      "price_cad": 45.02,
+      "in_stock": true,
+      "attributes": {
+       "shade": "A2"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1079",
+    "brand": "Medivo",
+    "mfr_code": "ME-54942",
+    "category": "composite",
+    "name": "Medivo universal composite, shade A2, 4 g syringe",
+    "pack_size": 1,
+    "unit": "syringe",
+    "attributes": {
+     "shade": "A2"
+    },
+    "price_cad": 38.8,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 185
+ },
+ "seconds": 1.1
+}

@@ -1,0 +1,53 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "PROCHOICE",
+    "category": "impression",
+    "attributes": {
+     "body": "heavy body",
+     "set": "regular set"
+    },
+    "pack_size": 2,
+    "product_code": "PR-53540",
+    "boxes_visible": 1,
+    "confidence": "high",
+    "evidence": "\"VPS impression material / heavy body, regular set / 50 ml cartridges / 2 cartridges\" and product code \"PR-53540\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1091",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code PR-53540 matches ProChoice VPS impression material, heavy body, regular set, 50 ml cartridges.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1091",
+    "brand": "ProChoice",
+    "mfr_code": "PR-53540",
+    "category": "impression",
+    "name": "ProChoice VPS impression material, heavy body, regular set, 50 ml cartridges",
+    "pack_size": 2,
+    "unit": "cartridges",
+    "attributes": {
+     "body": "heavy body",
+     "set": "regular set"
+    },
+    "price_cad": 39.88,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 3,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 199
+ },
+ "seconds": 1.1
+}

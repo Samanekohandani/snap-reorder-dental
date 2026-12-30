@@ -1,0 +1,49 @@
+image,kind,source,brand_on_box,category,found,matched_sku,correct,exact,catalog_brand,confidence,method
+box_01.png,box,catalog_brand,Medivo,gloves,True,SKU-1044,True,True,True,high,product_code
+box_02.png,box,catalog_brand,Clinix,masks,True,SKU-1051,True,True,True,high,product_code
+box_03.png,box,catalog_brand,ProChoice,bibs,True,SKU-1057,True,True,True,high,product_code
+box_04.png,box,catalog_brand,Clinix,prophy_paste,True,SKU-1066,True,True,True,high,product_code
+box_05.png,box,catalog_brand,Medivo,composite,True,SKU-1083,True,True,True,high,attributes
+box_06.png,box,catalog_brand,ProChoice,impression,True,SKU-1091,True,True,True,high,product_code
+box_07.png,box,catalog_brand,Clinix,burs,True,SKU-1100,True,True,True,high,product_code
+box_08.png,box,catalog_brand,Clinix,pouches,True,SKU-1109,True,True,True,high,product_code
+box_09.png,box,catalog_brand,ProChoice,wipes,True,SKU-1111,True,True,True,high,product_code
+box_10.png,box,catalog_brand,Dentra,saliva_ejectors,True,SKU-1117,True,True,True,high,product_code
+box_11.png,box,catalog_brand,Dentra,gloves,True,SKU-1038,True,True,True,high,product_code
+box_12.png,box,catalog_brand,Clinix,masks,True,SKU-1050,True,True,True,high,product_code
+box_13.png,box,catalog_brand,Clinix,bibs,True,SKU-1061,True,True,True,high,product_code
+box_14.png,box,catalog_brand,Dentra,prophy_paste,True,SKU-1072,True,True,True,high,product_code
+box_15.png,box,catalog_brand,Medivo,composite,True,SKU-1081,True,True,True,high,product_code
+box_16.png,box,other_brand,Acme Dental,impression,True,SKU-1085,True,False,False,high,attributes
+box_17.png,box,other_brand,Acme Dental,burs,True,SKU-1097,True,False,False,high,attributes
+box_18.png,box,other_brand,BrightGuard,pouches,True,SKU-1107,True,False,False,high,attributes
+box_19.png,box,other_brand,Nordic Care,wipes,True,SKU-1113,True,False,False,high,attributes
+box_20.png,box,other_brand,Acme Dental,saliva_ejectors,True,SKU-1115,True,False,False,high,attributes
+box_21.png,box,other_brand,Nordic Care,gloves,True,SKU-1013,True,False,False,high,attributes
+box_22.png,box,other_brand,Nordic Care,masks,True,SKU-1056,True,False,False,high,attributes
+box_23.png,box,other_brand,Vertex Dental,bibs,True,SKU-1063,True,False,False,high,attributes
+box_24.png,box,other_brand,Vertex Dental,prophy_paste,True,SKU-1068,True,False,False,high,attributes
+box_25.png,box,other_brand,Vertex Dental,composite,True,SKU-1079,True,False,False,high,attributes
+box_26.png,box,other_brand,BrightGuard,impression,True,SKU-1088,True,False,False,high,attributes
+box_27.png,box,other_brand,BrightGuard,burs,True,SKU-1095,True,False,False,high,attributes
+box_28.png,box,other_brand,Vertex Dental,pouches,True,SKU-1105,True,False,False,high,attributes
+box_29.png,box,other_brand,BrightGuard,gloves,True,SKU-1026,True,False,False,high,attributes
+box_30.png,box,other_brand,Vertex Dental,masks,True,SKU-1053,True,False,False,high,attributes
+shelf_01.png,shelf,mixed,Nordic Care,prophy_paste,True,SKU-1074,True,False,False,high,attributes
+shelf_01.png,shelf,mixed,Nordic Care,bibs,True,SKU-1059,True,False,False,high,attributes
+shelf_01.png,shelf,mixed,Nordic Care,burs,True,SKU-1101,True,False,False,high,attributes
+shelf_01.png,shelf,mixed,Dentra,prophy_paste,True,SKU-1076,True,True,True,high,product_code
+shelf_02.png,shelf,mixed,Acme Dental,burs,True,SKU-1104,True,False,False,high,attributes
+shelf_02.png,shelf,mixed,Acme Dental,prophy_paste,True,SKU-1075,True,False,False,high,attributes
+shelf_02.png,shelf,mixed,Clinix,gloves,True,SKU-1002,True,True,True,high,product_code
+shelf_03.png,shelf,mixed,ProChoice,gloves,True,SKU-1012,True,True,True,high,product_code
+shelf_03.png,shelf,mixed,ProChoice,prophy_paste,True,SKU-1073,True,True,True,high,product_code
+shelf_03.png,shelf,mixed,Medivo,impression,True,SKU-1090,True,True,True,high,product_code
+shelf_04.png,shelf,mixed,Medivo,gloves,True,SKU-1018,True,True,True,high,product_code
+shelf_04.png,shelf,mixed,Dentra,burs,True,SKU-1102,True,True,True,high,product_code
+shelf_04.png,shelf,mixed,BrightGuard,burs,True,SKU-1094,True,False,False,high,attributes
+shelf_04.png,shelf,mixed,Acme Dental,gloves,True,SKU-1009,True,False,False,high,attributes
+shelf_05.png,shelf,mixed,Vertex Dental,prophy_paste,True,SKU-1075,True,False,False,high,attributes
+shelf_05.png,shelf,mixed,ProChoice,gloves,True,SKU-1046,True,True,True,high,product_code
+shelf_05.png,shelf,mixed,Clinix,gloves,True,SKU-1002,True,True,True,high,product_code
+shelf_05.png,shelf,mixed,Medivo,gloves,True,SKU-1018,True,True,True,high,product_code

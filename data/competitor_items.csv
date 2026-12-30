@@ -1,0 +1,16 @@
+brand,product_code,category,attributes,pack_size
+Acme Dental,AC-54681,impression,"{""body"": ""light body"", ""set"": ""fast set""}",2
+Acme Dental,AC-85156,burs,"{""type"": ""carbide"", ""shape"": ""pear #330""}",10
+BrightGuard,BR-67640,pouches,"{""size"": ""5.25 x 10 in""}",200
+Nordic Care,NO-22387,wipes,"{""type"": ""alcohol-free""}",160
+Acme Dental,AC-30218,saliva_ejectors,"{""color"": ""clear/blue""}",100
+Nordic Care,NO-13495,gloves,"{""material"": ""nitrile"", ""color"": ""purple"", ""size"": ""S""}",100
+Nordic Care,NO-18870,masks,"{""level"": ""ASTM Level 3"", ""color"": ""white""}",50
+Vertex Dental,VE-58237,bibs,"{""color"": ""white"", ""ply"": ""3-ply""}",500
+Vertex Dental,VE-89310,prophy_paste,"{""grit"": ""fine"", ""flavor"": ""cherry""}",200
+Vertex Dental,VE-57303,composite,"{""shade"": ""A2""}",1
+BrightGuard,BR-96341,impression,"{""body"": ""light body"", ""set"": ""regular set""}",2
+BrightGuard,BR-52917,burs,"{""type"": ""carbide"", ""shape"": ""round #4""}",10
+Vertex Dental,VE-15938,pouches,"{""size"": ""3.5 x 9 in""}",200
+BrightGuard,BR-64127,gloves,"{""material"": ""latex"", ""color"": ""blue"", ""size"": ""S""}",100
+Vertex Dental,VE-55398,masks,"{""level"": ""ASTM Level 3"", ""color"": ""blue""}",50

@@ -1,0 +1,82 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "NORDIC CARE",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "purple",
+     "size": "S"
+    },
+    "boxes_visible": 1,
+    "pack_size": 100,
+    "product_code": "NO-13495",
+    "confidence": "high",
+    "evidence": "\"Nitrile exam gloves\" / \"purple, powder-free\" / \"size S\" / \"100 gloves\" / \"NO-13495\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1013",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same material: nitrile, color: purple, size: S.",
+    "options": [
+     {
+      "sku": "SKU-1014",
+      "brand": "Clinix",
+      "name": "Clinix nitrile exam gloves, purple, powder-free, size S",
+      "pack_size": 100,
+      "price_cad": 12.64,
+      "in_stock": true,
+      "attributes": {
+       "material": "nitrile",
+       "color": "purple",
+       "size": "S"
+      }
+     },
+     {
+      "sku": "SKU-1016",
+      "brand": "Medivo",
+      "name": "Medivo nitrile exam gloves, purple, powder-free, size S",
+      "pack_size": 200,
+      "price_cad": 20.31,
+      "in_stock": true,
+      "attributes": {
+       "material": "nitrile",
+       "color": "purple",
+       "size": "S"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1013",
+    "brand": "ProChoice",
+    "mfr_code": "PR-47930",
+    "category": "gloves",
+    "name": "ProChoice nitrile exam gloves, purple, powder-free, size S",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "purple",
+     "size": "S"
+    },
+    "price_cad": 11.9,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 210
+ },
+ "seconds": 1.1
+}

@@ -1,0 +1,63 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "Vertex Dental",
+    "category": "pouches",
+    "attributes": {
+     "size": "3.5 x 9 in"
+    },
+    "boxes_visible": 1,
+    "pack_size": 200,
+    "product_code": "VE-15938",
+    "confidence": "high",
+    "evidence": "VERTEX DENTAL / Self-seal sterilization pouches / 3.5 x 9 in / 200 pouches / VE-15938",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1105",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same size: 3.5 x 9 in.",
+    "options": [
+     {
+      "sku": "SKU-1106",
+      "brand": "Clinix",
+      "name": "Clinix self-seal sterilization pouches, 3.5 x 9 in",
+      "pack_size": 200,
+      "price_cad": 14.95,
+      "in_stock": true,
+      "attributes": {
+       "size": "3.5 x 9 in"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1105",
+    "brand": "Dentra",
+    "mfr_code": "DE-97062",
+    "category": "pouches",
+    "name": "Dentra self-seal sterilization pouches, 3.5 x 9 in",
+    "pack_size": 200,
+    "unit": "pouches",
+    "attributes": {
+     "size": "3.5 x 9 in"
+    },
+    "price_cad": 14.01,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 196
+ },
+ "seconds": 1.1
+}

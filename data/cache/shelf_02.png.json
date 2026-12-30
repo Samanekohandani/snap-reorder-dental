@@ -1,0 +1,167 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "ACME DENTAL",
+    "category": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "pear #330"
+    },
+    "boxes_visible": 1,
+    "pack_size": 10,
+    "product_code": "AC-17552",
+    "confidence": "high",
+    "evidence": "Diamond burs / FG, pear #330 / 10 burs / AC-17552",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1104",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same type: diamond, shape: pear #330.",
+    "options": [
+     {
+      "sku": "SKU-1103",
+      "brand": "Dentra",
+      "name": "Dentra diamond burs, FG, pear #330",
+      "pack_size": 10,
+      "price_cad": 15.58,
+      "in_stock": false,
+      "attributes": {
+       "type": "diamond",
+       "shape": "pear #330"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1104",
+    "brand": "Clinix",
+    "mfr_code": "CL-80575",
+    "category": "burs",
+    "name": "Clinix diamond burs, FG, pear #330",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "pear #330"
+    },
+    "price_cad": 21.13,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "ACME DENTAL",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "cherry"
+    },
+    "boxes_visible": 1,
+    "pack_size": 200,
+    "product_code": "AC-71080",
+    "confidence": "high",
+    "evidence": "Prophy paste cups / coarse grit, cherry / 200 cups / AC-71080",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1075",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same grit: coarse, flavor: cherry.",
+    "options": [
+     {
+      "sku": "SKU-1076",
+      "brand": "Dentra",
+      "name": "Dentra prophy paste cups, coarse grit, cherry",
+      "pack_size": 200,
+      "price_cad": 25.54,
+      "in_stock": true,
+      "attributes": {
+       "grit": "coarse",
+       "flavor": "cherry"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1075",
+    "brand": "Medivo",
+    "mfr_code": "ME-81200",
+    "category": "prophy_paste",
+    "name": "Medivo prophy paste cups, coarse grit, cherry",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "cherry"
+    },
+    "price_cad": 21.73,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "S"
+    },
+    "boxes_visible": 1,
+    "pack_size": 100,
+    "product_code": "CL-98696",
+    "confidence": "high",
+    "evidence": "Nitrile exam gloves / blue, powder-free / size S / 100 gloves / CL-98696",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1002",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-98696 matches Clinix nitrile exam gloves, blue, powder-free, size S.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1002",
+    "brand": "Clinix",
+    "mfr_code": "CL-98696",
+    "category": "gloves",
+    "name": "Clinix nitrile exam gloves, blue, powder-free, size S",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "S"
+    },
+    "price_cad": 12.19,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 418
+ },
+ "seconds": 1.8
+}

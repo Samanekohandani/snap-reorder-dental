@@ -1,0 +1,66 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "ACME DENTAL",
+    "category": "burs",
+    "attributes": {
+     "type": "carbide",
+     "shape": "pear #330"
+    },
+    "boxes_visible": 1,
+    "pack_size": 10,
+    "product_code": "AC-85156",
+    "confidence": "high",
+    "evidence": "Label reads 'ACME DENTAL', 'Carbide burs', 'FG, pear #330', '10 burs', 'AC-85156'",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1097",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same type: carbide, shape: pear #330.",
+    "options": [
+     {
+      "sku": "SKU-1098",
+      "brand": "Dentra",
+      "name": "Dentra carbide burs, FG, pear #330",
+      "pack_size": 10,
+      "price_cad": 21.48,
+      "in_stock": true,
+      "attributes": {
+       "type": "carbide",
+       "shape": "pear #330"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1097",
+    "brand": "ProChoice",
+    "mfr_code": "PR-76768",
+    "category": "burs",
+    "name": "ProChoice carbide burs, FG, pear #330",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "carbide",
+     "shape": "pear #330"
+    },
+    "price_cad": 17.51,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 201
+ },
+ "seconds": 1.1
+}

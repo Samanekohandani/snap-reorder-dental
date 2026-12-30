@@ -1,0 +1,55 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "DENTRA",
+    "category": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "purple",
+     "size": "S"
+    },
+    "pack_size": 100,
+    "product_code": "DE-21226",
+    "boxes_visible": 1,
+    "confidence": "high",
+    "evidence": "\"DENTRA\" header; \"Latex exam gloves\", \"purple, powder-free\", \"size S\", \"100 gloves\", code \"DE-21226\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1038",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code DE-21226 matches Dentra latex exam gloves, purple, powder-free, size S.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1038",
+    "brand": "Dentra",
+    "mfr_code": "DE-21226",
+    "category": "gloves",
+    "name": "Dentra latex exam gloves, purple, powder-free, size S",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "purple",
+     "size": "S"
+    },
+    "price_cad": 13.0,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 211
+ },
+ "seconds": 1.1
+}

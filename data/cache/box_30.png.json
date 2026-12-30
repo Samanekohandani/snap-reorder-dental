@@ -1,0 +1,66 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "Vertex Dental",
+    "category": "masks",
+    "attributes": {
+     "level": "ASTM Level 3",
+     "color": "blue"
+    },
+    "boxes_visible": 1,
+    "pack_size": 50,
+    "product_code": "VE-55398",
+    "confidence": "high",
+    "evidence": "\"VERTEX DENTAL\" / \"Earloop procedure masks\" / \"ASTM Level 3, blue\" / \"50 masks\" / \"VE-55398\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1053",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same level: ASTM Level 3, color: blue.",
+    "options": [
+     {
+      "sku": "SKU-1054",
+      "brand": "Clinix",
+      "name": "Clinix earloop procedure masks, ASTM Level 3, blue",
+      "pack_size": 50,
+      "price_cad": 9.48,
+      "in_stock": true,
+      "attributes": {
+       "level": "ASTM Level 3",
+       "color": "blue"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1053",
+    "brand": "ProChoice",
+    "mfr_code": "PR-80292",
+    "category": "masks",
+    "name": "ProChoice earloop procedure masks, ASTM Level 3, blue",
+    "pack_size": 50,
+    "unit": "masks",
+    "attributes": {
+     "level": "ASTM Level 3",
+     "color": "blue"
+    },
+    "price_cad": 8.71,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 4,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 216
+ },
+ "seconds": 1.3
+}

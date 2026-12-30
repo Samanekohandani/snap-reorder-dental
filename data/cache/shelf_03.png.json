@@ -1,0 +1,156 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "PROCHOICE",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "L"
+    },
+    "boxes_visible": null,
+    "pack_size": 200,
+    "product_code": "PR-85674",
+    "confidence": "high",
+    "evidence": "Nitrile exam gloves / blue, powder-free / size L / 200 gloves / PR-85674",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1012",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code PR-85674 matches ProChoice nitrile exam gloves, blue, powder-free, size L.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1012",
+    "brand": "ProChoice",
+    "mfr_code": "PR-85674",
+    "category": "gloves",
+    "name": "ProChoice nitrile exam gloves, blue, powder-free, size L",
+    "pack_size": 200,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "L"
+    },
+    "price_cad": 25.34,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "PROCHOICE",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "mint"
+    },
+    "boxes_visible": null,
+    "pack_size": 200,
+    "product_code": "PR-44760",
+    "confidence": "high",
+    "evidence": "Prophy paste cups / coarse grit, mint / 200 cups / PR-44760",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1073",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code PR-44760 matches ProChoice prophy paste cups, coarse grit, mint.",
+    "options": []
+   },
+   "status": "out_of_stock_alternative",
+   "product": {
+    "sku": "SKU-1073",
+    "brand": "ProChoice",
+    "mfr_code": "PR-44760",
+    "category": "prophy_paste",
+    "name": "ProChoice prophy paste cups, coarse grit, mint",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "mint"
+    },
+    "price_cad": 22.19,
+    "in_stock": false,
+    "in_stock_alternative": "SKU-1074"
+   },
+   "alternative": {
+    "sku": "SKU-1074",
+    "brand": "Medivo",
+    "mfr_code": "ME-19016",
+    "category": "prophy_paste",
+    "name": "Medivo prophy paste cups, coarse grit, mint",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "mint"
+    },
+    "price_cad": 23.33,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "MEDIVO",
+    "category": "impression",
+    "attributes": {
+     "body": "heavy body",
+     "set": "fast set"
+    },
+    "boxes_visible": null,
+    "pack_size": null,
+    "product_code": "ME-33206",
+    "confidence": "high",
+    "evidence": "VPS impression material / heavy body, fast set / 50 ml cartridges / 2 cartridges / ME-33206",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1090",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code ME-33206 matches Medivo VPS impression material, heavy body, fast set, 50 ml cartridges.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1090",
+    "brand": "Medivo",
+    "mfr_code": "ME-33206",
+    "category": "impression",
+    "name": "Medivo VPS impression material, heavy body, fast set, 50 ml cartridges",
+    "pack_size": 2,
+    "unit": "cartridges",
+    "attributes": {
+     "body": "heavy body",
+     "set": "fast set"
+    },
+    "price_cad": 42.9,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 3,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 426
+ },
+ "seconds": 1.9
+}

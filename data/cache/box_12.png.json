@@ -1,0 +1,53 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "masks",
+    "attributes": {
+     "level": "ASTM Level 1",
+     "color": "blue"
+    },
+    "boxes_visible": 1,
+    "pack_size": 50,
+    "product_code": "CL-56438",
+    "confidence": "high",
+    "evidence": "\"Earloop procedure masks\" / \"ASTM Level 1, blue\" / \"50 masks\" / \"CL-56438\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1050",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-56438 matches Clinix earloop procedure masks, ASTM Level 1, blue.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1050",
+    "brand": "Clinix",
+    "mfr_code": "CL-56438",
+    "category": "masks",
+    "name": "Clinix earloop procedure masks, ASTM Level 1, blue",
+    "pack_size": 50,
+    "unit": "masks",
+    "attributes": {
+     "level": "ASTM Level 1",
+     "color": "blue"
+    },
+    "price_cad": 10.27,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 4,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 199
+ },
+ "seconds": 1.1
+}

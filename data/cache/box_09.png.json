@@ -1,0 +1,51 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "PROCHOICE",
+    "category": "wipes",
+    "attributes": {
+     "type": "alcohol-based"
+    },
+    "boxes_visible": 1,
+    "pack_size": 160,
+    "product_code": "PR-66346",
+    "confidence": "high",
+    "evidence": "\"Surface disinfectant wipes\" / \"alcohol-based\" / \"160 wipes\" / \"PR-66346\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1111",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code PR-66346 matches ProChoice surface disinfectant wipes, alcohol-based.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1111",
+    "brand": "ProChoice",
+    "mfr_code": "PR-66346",
+    "category": "wipes",
+    "name": "ProChoice surface disinfectant wipes, alcohol-based",
+    "pack_size": 160,
+    "unit": "wipes",
+    "attributes": {
+     "type": "alcohol-based"
+    },
+    "price_cad": 11.88,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 3,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 191
+ },
+ "seconds": 1.0
+}

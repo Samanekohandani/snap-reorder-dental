@@ -1,0 +1,157 @@
+{
+  "name": "Snap & Reorder - order notification",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "snap-reorder",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "20a386bb-a2ae-48f2-9f17-3fff71f4983a",
+      "name": "Order approved (webhook)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "192e4c77-aa86-4bd7-b8e6-41ce8aaa5d3b"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Turn the order sent by the app into an email and a clean record.\nconst o = $input.first().json.body ?? $input.first().json;\nconst lines = o.lines || [];\nconst unmatched = o.unmatched || [];\nconst money = n => '$' + Number(n || 0).toFixed(2);\nconst rows = lines.map(l => `<tr><td>${l.SKU}</td><td>${l.Order}</td><td align=\"right\">${l['Qty (boxes)']}</td><td align=\"right\">${money(l['Price CAD'])}</td></tr>`).join('');\nconst miss = unmatched.map(u => `<li>${[u.seen?.brand, u.seen?.category].filter(Boolean).join(' ')}: ${u.reason || ''}</li>`).join('');\nconst html = `<p>New reorder request from <b>${o.clinic}</b> (order ${o.order_id}).</p>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\"><tr><th>SKU</th><th>Product</th><th>Qty</th><th>Price CAD</th></tr>${rows}</table>\n<p><b>Total: ${money(o.total_cad)}</b> (before tax)</p>\n${miss ? `<p>Could not match from the catalog (follow up with the clinic):</p><ul>${miss}</ul>` : ''}\n<p style=\"color:#888\">Sent automatically by Snap &amp; Reorder. Source: ${o.source || '-'}</p>`;\nreturn [{ json: {\n  time: $now.toFormat('yyyy-MM-dd HH:mm'),\n  order_id: o.order_id, clinic: o.clinic, total_cad: o.total_cad,\n  items: lines.map(l => `${l['Qty (boxes)']} x ${l.SKU} ${l.Order}`).join('; '),\n  unmatched: unmatched.length, source: o.source || '',\n  subject: `New reorder: ${o.clinic} - ${money(o.total_cad)}${unmatched.length ? ' (needs follow-up)' : ''}`,\n  html,\n}}];"
+      },
+      "id": "655370ac-b90b-4c5d-ab66-8f890ff5ef24",
+      "name": "Format order",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "sales-team@example.com",
+        "subject": "={{ $json.subject }}",
+        "emailType": "html",
+        "message": "={{ $json.html }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "b67d8399-34ff-467a-944d-09b2bd7bc2bc",
+      "name": "Email sales team",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        500,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Keep only the columns of the Google Sheet.\nconst j = $input.first().json;\nreturn [{ json: { time: j.time, order_id: j.order_id, clinic: j.clinic, items: j.items,\n  total_cad: j.total_cad, unmatched: j.unmatched, source: j.source } }];"
+      },
+      "id": "23046dbb-f8d1-4dde-af91-ebfded6e3e6b",
+      "name": "Sheet row",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        500,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": ""
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Orders"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "8f86c89b-9be5-44a5-bccf-99db970f6acf",
+      "name": "Log to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        740,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Snap & Reorder: order notification\nThe Streamlit app POSTs each approved order here.\n1. Email the sales team (change the address in **Email sales team**).\n2. Add one row per order to a Google Sheet with a tab named **Orders** and headers:\n`time, order_id, clinic, items, total_cad, unmatched, source`\n\nConnect your own Gmail and Google Sheets credentials, then **activate** the workflow and copy the **Production URL** into `N8N_WEBHOOK_URL`.",
+        "height": 260,
+        "width": 520
+      },
+      "id": "dd1b27a8-8673-4288-9560-8d8e447eb22a",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -320
+      ]
+    }
+  ],
+  "connections": {
+    "Order approved (webhook)": {
+      "main": [
+        [
+          {
+            "node": "Format order",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format order": {
+      "main": [
+        [
+          {
+            "node": "Email sales team",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Sheet row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sheet row": {
+      "main": [
+        [
+          {
+            "node": "Log to Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false
+}

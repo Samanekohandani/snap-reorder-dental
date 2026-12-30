@@ -1,0 +1,63 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "BRIGHTGUARD",
+    "category": "pouches",
+    "attributes": {
+     "size": "5.25 x 10 in"
+    },
+    "boxes_visible": 1,
+    "pack_size": 200,
+    "product_code": "BR-67640",
+    "confidence": "high",
+    "evidence": "BRIGHTGUARD; Self-seal sterilization pouches; 5.25 x 10 in; 200 pouches; BR-67640",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1107",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same size: 5.25 x 10 in.",
+    "options": [
+     {
+      "sku": "SKU-1108",
+      "brand": "Clinix",
+      "name": "Clinix self-seal sterilization pouches, 5.25 x 10 in",
+      "pack_size": 200,
+      "price_cad": 15.32,
+      "in_stock": false,
+      "attributes": {
+       "size": "5.25 x 10 in"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1107",
+    "brand": "Medivo",
+    "mfr_code": "ME-63528",
+    "category": "pouches",
+    "name": "Medivo self-seal sterilization pouches, 5.25 x 10 in",
+    "pack_size": 200,
+    "unit": "pouches",
+    "attributes": {
+     "size": "5.25 x 10 in"
+    },
+    "price_cad": 13.42,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 199
+ },
+ "seconds": 1.0
+}

@@ -1,0 +1,66 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "VERTEX DENTAL",
+    "category": "bibs",
+    "attributes": {
+     "color": "white",
+     "ply": "3-ply"
+    },
+    "boxes_visible": 1,
+    "pack_size": 500,
+    "product_code": "VE-58237",
+    "confidence": "high",
+    "evidence": "Header 'VERTEX DENTAL'; 'Patient bibs'; '3-ply, white'; '500 bibs'; code 'VE-58237' under barcode",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1063",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same color: white, ply: 3-ply.",
+    "options": [
+     {
+      "sku": "SKU-1064",
+      "brand": "ProChoice",
+      "name": "ProChoice patient bibs, 3-ply, white",
+      "pack_size": 500,
+      "price_cad": 32.16,
+      "in_stock": false,
+      "attributes": {
+       "color": "white",
+       "ply": "3-ply"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1063",
+    "brand": "Medivo",
+    "mfr_code": "ME-72493",
+    "category": "bibs",
+    "name": "Medivo patient bibs, 3-ply, white",
+    "pack_size": 500,
+    "unit": "bibs",
+    "attributes": {
+     "color": "white",
+     "ply": "3-ply"
+    },
+    "price_cad": 24.29,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 210
+ },
+ "seconds": 1.2
+}

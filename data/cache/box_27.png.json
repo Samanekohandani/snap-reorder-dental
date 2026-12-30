@@ -1,0 +1,66 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "BRIGHTGUARD",
+    "category": "burs",
+    "attributes": {
+     "type": "carbide",
+     "shape": "round #4"
+    },
+    "boxes_visible": 1,
+    "pack_size": 10,
+    "product_code": "BR-52917",
+    "confidence": "high",
+    "evidence": "\"BRIGHTGUARD\" header; \"Carbide burs\"; \"FG, round #4\"; \"10 burs\"; \"BR-52917\" under barcode",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1095",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same type: carbide, shape: round #4.",
+    "options": [
+     {
+      "sku": "SKU-1096",
+      "brand": "Dentra",
+      "name": "Dentra carbide burs, FG, round #4",
+      "pack_size": 10,
+      "price_cad": 19.46,
+      "in_stock": true,
+      "attributes": {
+       "type": "carbide",
+       "shape": "round #4"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1095",
+    "brand": "Clinix",
+    "mfr_code": "CL-39831",
+    "category": "burs",
+    "name": "Clinix carbide burs, FG, round #4",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "carbide",
+     "shape": "round #4"
+    },
+    "price_cad": 17.22,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 214
+ },
+ "seconds": 1.2
+}

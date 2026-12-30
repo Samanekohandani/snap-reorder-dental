@@ -1,0 +1,226 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "MEDIVO",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "purple",
+     "size": "M"
+    },
+    "boxes_visible": 1,
+    "pack_size": 100,
+    "product_code": "ME-59735",
+    "confidence": "high",
+    "evidence": "MEDIVO - Nitrile exam gloves, purple, powder-free, size M, 100 gloves, ME-59735",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1018",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code ME-59735 matches Medivo nitrile exam gloves, purple, powder-free, size M.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1018",
+    "brand": "Medivo",
+    "mfr_code": "ME-59735",
+    "category": "gloves",
+    "name": "Medivo nitrile exam gloves, purple, powder-free, size M",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "purple",
+     "size": "M"
+    },
+    "price_cad": 9.98,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "DENTRA",
+    "category": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #4"
+    },
+    "boxes_visible": 1,
+    "pack_size": 10,
+    "product_code": "DE-25157",
+    "confidence": "high",
+    "evidence": "DENTRA - Diamond burs, FG, round #4, 10 burs, DE-25157",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1102",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code DE-25157 matches Dentra diamond burs, FG, round #4.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1102",
+    "brand": "Dentra",
+    "mfr_code": "DE-25157",
+    "category": "burs",
+    "name": "Dentra diamond burs, FG, round #4",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #4"
+    },
+    "price_cad": 21.5,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "BRIGHTGUARD",
+    "category": "burs",
+    "attributes": {
+     "type": "carbide",
+     "shape": "round #2"
+    },
+    "boxes_visible": 1,
+    "pack_size": 10,
+    "product_code": "BR-57945",
+    "confidence": "high",
+    "evidence": "BRIGHTGUARD - Carbide burs, FG, round #2, 10 burs, BR-57945",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1094",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same type: carbide, shape: round #2.",
+    "options": [
+     {
+      "sku": "SKU-1093",
+      "brand": "Dentra",
+      "name": "Dentra carbide burs, FG, round #2",
+      "pack_size": 10,
+      "price_cad": 16.3,
+      "in_stock": true,
+      "attributes": {
+       "type": "carbide",
+       "shape": "round #2"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1094",
+    "brand": "Clinix",
+    "mfr_code": "CL-71694",
+    "category": "burs",
+    "name": "Clinix carbide burs, FG, round #2",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "carbide",
+     "shape": "round #2"
+    },
+    "price_cad": 15.54,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "ACME DENTAL",
+    "category": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "L"
+    },
+    "boxes_visible": 1,
+    "pack_size": 100,
+    "product_code": "AC-63626",
+    "confidence": "high",
+    "evidence": "ACME DENTAL - Nitrile exam gloves, blue, powder-free, size L, 100 gloves, AC-63626",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1009",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same material: nitrile, color: blue, size: L.",
+    "options": [
+     {
+      "sku": "SKU-1010",
+      "brand": "ProChoice",
+      "name": "ProChoice nitrile exam gloves, blue, powder-free, size L",
+      "pack_size": 100,
+      "price_cad": 12.46,
+      "in_stock": true,
+      "attributes": {
+       "material": "nitrile",
+       "color": "blue",
+       "size": "L"
+      }
+     },
+     {
+      "sku": "SKU-1011",
+      "brand": "Clinix",
+      "name": "Clinix nitrile exam gloves, blue, powder-free, size L",
+      "pack_size": 200,
+      "price_cad": 22.95,
+      "in_stock": true,
+      "attributes": {
+       "material": "nitrile",
+       "color": "blue",
+       "size": "L"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1009",
+    "brand": "Clinix",
+    "mfr_code": "CL-55082",
+    "category": "gloves",
+    "name": "Clinix nitrile exam gloves, blue, powder-free, size L",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "nitrile",
+     "color": "blue",
+     "size": "L"
+    },
+    "price_cad": 10.73,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 563
+ },
+ "seconds": 2.0
+}

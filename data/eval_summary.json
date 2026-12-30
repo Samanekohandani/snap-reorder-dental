@@ -1,0 +1,15 @@
+{
+ "model": "claude-haiku-5-5",
+ "photos": 35,
+ "products_in_photos": 48,
+ "item_detection_pct": 100.0,
+ "match_accuracy_pct": 100.0,
+ "match_accuracy_single_box_pct": 100.0,
+ "match_accuracy_shelf_pct": 100.0,
+ "exact_match_catalog_brands_pct": 100.0,
+ "equivalent_match_other_brands_pct": 100.0,
+ "low_confidence_flags": 0,
+ "low_confidence_that_were_wrong": 0,
+ "avg_seconds_per_photo": 1.8,
+ "est_cost_usd_total": 0.0136
+}

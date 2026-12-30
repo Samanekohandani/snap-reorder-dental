@@ -1,0 +1,50 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "MEDIVO",
+    "category": "composite",
+    "attributes": {
+     "shade": "A3"
+    },
+    "pack_size": 1,
+    "product_code": "ME-65518",
+    "confidence": "high",
+    "evidence": "MEDIVO / Universal composite / shade A3, 4 g syringe / 1 syringe / ME-65518",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1081",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code ME-65518 matches Medivo universal composite, shade A3, 4 g syringe.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1081",
+    "brand": "Medivo",
+    "mfr_code": "ME-65518",
+    "category": "composite",
+    "name": "Medivo universal composite, shade A3, 4 g syringe",
+    "pack_size": 1,
+    "unit": "syringe",
+    "attributes": {
+     "shade": "A3"
+    },
+    "price_cad": 37.06,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 168
+ },
+ "seconds": 1.0
+}

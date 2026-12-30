@@ -1,0 +1,65 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "NORDIC CARE",
+    "category": "masks",
+    "attributes": {
+     "level": "ASTM Level 3",
+     "color": "white"
+    },
+    "pack_size": 50,
+    "product_code": "NO-18870",
+    "confidence": "high",
+    "evidence": "Earloop procedure masks / ASTM Level 3, white / 50 masks / NO-18870",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1056",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same level: ASTM Level 3, color: white.",
+    "options": [
+     {
+      "sku": "SKU-1055",
+      "brand": "ProChoice",
+      "name": "ProChoice earloop procedure masks, ASTM Level 3, white",
+      "pack_size": 50,
+      "price_cad": 10.76,
+      "in_stock": false,
+      "attributes": {
+       "level": "ASTM Level 3",
+       "color": "white"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1056",
+    "brand": "Dentra",
+    "mfr_code": "DE-80855",
+    "category": "masks",
+    "name": "Dentra earloop procedure masks, ASTM Level 3, white",
+    "pack_size": 50,
+    "unit": "masks",
+    "attributes": {
+     "level": "ASTM Level 3",
+     "color": "white"
+    },
+    "price_cad": 10.24,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 4,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 175
+ },
+ "seconds": 0.9
+}

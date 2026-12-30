@@ -1,0 +1,52 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "DENTRA",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "medium",
+     "flavor": "cherry"
+    },
+    "pack_size": 200,
+    "product_code": "DE-83792",
+    "confidence": "high",
+    "evidence": "\"Prophy paste cups\" / \"medium grit, cherry\" / \"200 cups\" / \"DE-83792\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1072",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code DE-83792 matches Dentra prophy paste cups, medium grit, cherry.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1072",
+    "brand": "Dentra",
+    "mfr_code": "DE-83792",
+    "category": "prophy_paste",
+    "name": "Dentra prophy paste cups, medium grit, cherry",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "medium",
+     "flavor": "cherry"
+    },
+    "price_cad": 25.62,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 186
+ },
+ "seconds": 1.0
+}

@@ -1,0 +1,68 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #2"
+    },
+    "boxes_visible": 1,
+    "pack_size": 10,
+    "product_code": "CL-44795",
+    "confidence": "high",
+    "evidence": "Label reads \"Diamond burs\", \"FG, round #2\", \"10 burs\", \"CL-44795\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1100",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-44795 matches Clinix diamond burs, FG, round #2.",
+    "options": []
+   },
+   "status": "out_of_stock_alternative",
+   "product": {
+    "sku": "SKU-1100",
+    "brand": "Clinix",
+    "mfr_code": "CL-44795",
+    "category": "burs",
+    "name": "Clinix diamond burs, FG, round #2",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #2"
+    },
+    "price_cad": 21.36,
+    "in_stock": false,
+    "in_stock_alternative": "SKU-1099"
+   },
+   "alternative": {
+    "sku": "SKU-1099",
+    "brand": "ProChoice",
+    "mfr_code": "PR-44237",
+    "category": "burs",
+    "name": "ProChoice diamond burs, FG, round #2",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #2"
+    },
+    "price_cad": 20.83,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 189
+ },
+ "seconds": 1.3
+}

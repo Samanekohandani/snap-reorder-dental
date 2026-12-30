@@ -1,0 +1,55 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "MEDIVO",
+    "category": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "purple",
+     "size": "M"
+    },
+    "boxes_visible": 1,
+    "pack_size": 200,
+    "product_code": "ME-87110",
+    "confidence": "high",
+    "evidence": "\"Latex exam gloves\", \"purple, powder-free\", \"size M\", \"200 gloves\", \"ME-87110\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1044",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code ME-87110 matches Medivo latex exam gloves, purple, powder-free, size M.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1044",
+    "brand": "Medivo",
+    "mfr_code": "ME-87110",
+    "category": "gloves",
+    "name": "Medivo latex exam gloves, purple, powder-free, size M",
+    "pack_size": 200,
+    "unit": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "purple",
+     "size": "M"
+    },
+    "price_cad": 21.3,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 200
+ },
+ "seconds": 20.3
+}

@@ -1,0 +1,53 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "PROCHOICE",
+    "category": "bibs",
+    "attributes": {
+     "color": "blue",
+     "ply": "2-ply"
+    },
+    "pack_size": 500,
+    "product_code": "PR-73653",
+    "confidence": "high",
+    "evidence": "\"Patient bibs\" / \"2-ply, blue\" / \"500 bibs\" / \"PR-73653\"",
+    "boxes_visible": 1,
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1057",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code PR-73653 matches ProChoice patient bibs, 2-ply, blue.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1057",
+    "brand": "ProChoice",
+    "mfr_code": "PR-73653",
+    "category": "bibs",
+    "name": "ProChoice patient bibs, 2-ply, blue",
+    "pack_size": 500,
+    "unit": "bibs",
+    "attributes": {
+     "color": "blue",
+     "ply": "2-ply"
+    },
+    "price_cad": 25.43,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 193
+ },
+ "seconds": 0.9
+}

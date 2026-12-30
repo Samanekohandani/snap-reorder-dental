@@ -1,0 +1,65 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "Vertex Dental",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "fine",
+     "flavor": "cherry"
+    },
+    "pack_size": 200,
+    "product_code": "VE-89310",
+    "confidence": "high",
+    "evidence": "Label reads \"VERTEX DENTAL\", \"Prophy paste cups\", \"fine grit, cherry\", \"200 cups\", \"VE-89310\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1068",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same grit: fine, flavor: cherry.",
+    "options": [
+     {
+      "sku": "SKU-1067",
+      "brand": "Dentra",
+      "name": "Dentra prophy paste cups, fine grit, cherry",
+      "pack_size": 200,
+      "price_cad": 25.39,
+      "in_stock": false,
+      "attributes": {
+       "grit": "fine",
+       "flavor": "cherry"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1068",
+    "brand": "Medivo",
+    "mfr_code": "ME-84085",
+    "category": "prophy_paste",
+    "name": "Medivo prophy paste cups, fine grit, cherry",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "fine",
+     "flavor": "cherry"
+    },
+    "price_cad": 25.92,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 203
+ },
+ "seconds": 1.3
+}

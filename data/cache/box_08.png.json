@@ -1,0 +1,51 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "pouches",
+    "attributes": {
+     "size": "7.5 x 13 in"
+    },
+    "boxes_visible": 1,
+    "pack_size": 200,
+    "product_code": "CL-98777",
+    "confidence": "high",
+    "evidence": "\"Self-seal sterilization pouches\", \"7.5 x 13 in\", \"200 pouches\", \"CL-98777\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1109",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-98777 matches Clinix self-seal sterilization pouches, 7.5 x 13 in.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1109",
+    "brand": "Clinix",
+    "mfr_code": "CL-98777",
+    "category": "pouches",
+    "name": "Clinix self-seal sterilization pouches, 7.5 x 13 in",
+    "pack_size": 200,
+    "unit": "pouches",
+    "attributes": {
+     "size": "7.5 x 13 in"
+    },
+    "price_cad": 16.51,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 193
+ },
+ "seconds": 1.0
+}

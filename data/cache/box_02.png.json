@@ -1,0 +1,53 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "CLINIX",
+    "category": "masks",
+    "attributes": {
+     "level": "ASTM Level 1",
+     "color": "white"
+    },
+    "pack_size": 50,
+    "product_code": "CL-95649",
+    "confidence": "high",
+    "evidence": "\"CLINIX\" header; \"Earloop procedure masks\"; \"ASTM Level 1, white\"; \"50 masks\"; code \"CL-95649\" under barcode",
+    "boxes_visible": 1,
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1051",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code CL-95649 matches Clinix earloop procedure masks, ASTM Level 1, white.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1051",
+    "brand": "Clinix",
+    "mfr_code": "CL-95649",
+    "category": "masks",
+    "name": "Clinix earloop procedure masks, ASTM Level 1, white",
+    "pack_size": 50,
+    "unit": "masks",
+    "attributes": {
+     "level": "ASTM Level 1",
+     "color": "white"
+    },
+    "price_cad": 8.26,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 4,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 213
+ },
+ "seconds": 1.2
+}

@@ -1,0 +1,12 @@
+# secrets
+.env
+*.key
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# local outputs
+data/orders/
+# old duplicate copy from the first unzip
+snap-reorder-dental/

@@ -1,0 +1,62 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "ACME DENTAL",
+    "category": "saliva_ejectors",
+    "attributes": {
+     "color": "clear/blue"
+    },
+    "pack_size": 100,
+    "product_code": "AC-30218",
+    "confidence": "high",
+    "evidence": "\"Saliva ejectors\" / \"clear/blue tip\" / \"100 ejectors\" / \"AC-30218\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1115",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same color: clear/blue.",
+    "options": [
+     {
+      "sku": "SKU-1116",
+      "brand": "Clinix",
+      "name": "Clinix saliva ejectors, clear/blue tip",
+      "pack_size": 100,
+      "price_cad": 7.96,
+      "in_stock": true,
+      "attributes": {
+       "color": "clear/blue"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1115",
+    "brand": "Medivo",
+    "mfr_code": "ME-91167",
+    "category": "saliva_ejectors",
+    "name": "Medivo saliva ejectors, clear/blue tip",
+    "pack_size": 100,
+    "unit": "ejectors",
+    "attributes": {
+     "color": "clear/blue"
+    },
+    "price_cad": 7.58,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 184
+ },
+ "seconds": 1.0
+}

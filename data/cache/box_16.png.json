@@ -1,0 +1,65 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "ACME DENTAL",
+    "category": "impression",
+    "attributes": {
+     "body": "light body",
+     "set": "fast set"
+    },
+    "pack_size": 2,
+    "product_code": "AC-54681",
+    "confidence": "high",
+    "evidence": "VPS impression material / light body, fast set / 50 ml cartridges / 2 cartridges",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1085",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same body: light body, set: fast set.",
+    "options": [
+     {
+      "sku": "SKU-1086",
+      "brand": "Medivo",
+      "name": "Medivo VPS impression material, light body, fast set, 50 ml cartridges",
+      "pack_size": 2,
+      "price_cad": 32.47,
+      "in_stock": false,
+      "attributes": {
+       "body": "light body",
+       "set": "fast set"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1085",
+    "brand": "Dentra",
+    "mfr_code": "DE-58393",
+    "category": "impression",
+    "name": "Dentra VPS impression material, light body, fast set, 50 ml cartridges",
+    "pack_size": 2,
+    "unit": "cartridges",
+    "attributes": {
+     "body": "light body",
+     "set": "fast set"
+    },
+    "price_cad": 31.05,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 3,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 170
+ },
+ "seconds": 0.9
+}

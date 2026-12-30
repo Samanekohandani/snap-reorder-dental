@@ -1,0 +1,217 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "NORDIC CARE",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "mint"
+    },
+    "pack_size": 200,
+    "product_code": "NO-47298",
+    "confidence": "high",
+    "evidence": "Prophy paste cups, coarse grit, mint; 200 cups; NO-47298",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1074",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same grit: coarse, flavor: mint.",
+    "options": [
+     {
+      "sku": "SKU-1073",
+      "brand": "ProChoice",
+      "name": "ProChoice prophy paste cups, coarse grit, mint",
+      "pack_size": 200,
+      "price_cad": 22.19,
+      "in_stock": false,
+      "attributes": {
+       "grit": "coarse",
+       "flavor": "mint"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1074",
+    "brand": "Medivo",
+    "mfr_code": "ME-19016",
+    "category": "prophy_paste",
+    "name": "Medivo prophy paste cups, coarse grit, mint",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "mint"
+    },
+    "price_cad": 23.33,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "NORDIC CARE",
+    "category": "bibs",
+    "attributes": {
+     "color": "blue",
+     "ply": "3-ply"
+    },
+    "pack_size": 500,
+    "product_code": "NO-25389",
+    "confidence": "high",
+    "evidence": "Patient bibs, 3-ply, blue; 500 bibs; NO-25389",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1059",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same color: blue, ply: 3-ply.",
+    "options": [
+     {
+      "sku": "SKU-1060",
+      "brand": "Dentra",
+      "name": "Dentra patient bibs, 3-ply, blue",
+      "pack_size": 500,
+      "price_cad": 30.63,
+      "in_stock": true,
+      "attributes": {
+       "color": "blue",
+       "ply": "3-ply"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1059",
+    "brand": "ProChoice",
+    "mfr_code": "PR-69638",
+    "category": "bibs",
+    "name": "ProChoice patient bibs, 3-ply, blue",
+    "pack_size": 500,
+    "unit": "bibs",
+    "attributes": {
+     "color": "blue",
+     "ply": "3-ply"
+    },
+    "price_cad": 26.4,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "NORDIC CARE",
+    "category": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #4"
+    },
+    "pack_size": 10,
+    "product_code": "NO-12853",
+    "confidence": "high",
+    "evidence": "Diamond burs, FG, round #4; 10 burs; NO-12853",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1101",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same type: diamond, shape: round #4.",
+    "options": [
+     {
+      "sku": "SKU-1102",
+      "brand": "Dentra",
+      "name": "Dentra diamond burs, FG, round #4",
+      "pack_size": 10,
+      "price_cad": 21.5,
+      "in_stock": true,
+      "attributes": {
+       "type": "diamond",
+       "shape": "round #4"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1101",
+    "brand": "Clinix",
+    "mfr_code": "CL-51114",
+    "category": "burs",
+    "name": "Clinix diamond burs, FG, round #4",
+    "pack_size": 10,
+    "unit": "burs",
+    "attributes": {
+     "type": "diamond",
+     "shape": "round #4"
+    },
+    "price_cad": 19.89,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  },
+  {
+   "seen": {
+    "brand": "DENTRA",
+    "category": "prophy_paste",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "cherry"
+    },
+    "pack_size": 200,
+    "product_code": "DE-95717",
+    "confidence": "high",
+    "evidence": "Prophy paste cups, coarse grit, cherry; 200 cups; DE-95717",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1076",
+    "method": "product_code",
+    "confidence": "high",
+    "reason": "Product code DE-95717 matches Dentra prophy paste cups, coarse grit, cherry.",
+    "options": []
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1076",
+    "brand": "Dentra",
+    "mfr_code": "DE-95717",
+    "category": "prophy_paste",
+    "name": "Dentra prophy paste cups, coarse grit, cherry",
+    "pack_size": 200,
+    "unit": "cups",
+    "attributes": {
+     "grit": "coarse",
+     "flavor": "cherry"
+    },
+    "price_cad": 25.54,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 1,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 517
+ },
+ "seconds": 2.1
+}

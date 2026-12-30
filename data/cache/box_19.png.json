@@ -1,0 +1,63 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "NORDIC CARE",
+    "category": "wipes",
+    "attributes": {
+     "type": "alcohol-free"
+    },
+    "boxes_visible": 1,
+    "pack_size": 160,
+    "product_code": "NO-22387",
+    "confidence": "high",
+    "evidence": "\"Surface disinfectant wipes\", \"alcohol-free\", \"160 wipes\", \"NO-22387\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1113",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same type: alcohol-free.",
+    "options": [
+     {
+      "sku": "SKU-1114",
+      "brand": "Medivo",
+      "name": "Medivo surface disinfectant wipes, alcohol-free",
+      "pack_size": 160,
+      "price_cad": 14.82,
+      "in_stock": true,
+      "attributes": {
+       "type": "alcohol-free"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1113",
+    "brand": "Clinix",
+    "mfr_code": "CL-72021",
+    "category": "wipes",
+    "name": "Clinix surface disinfectant wipes, alcohol-free",
+    "pack_size": 160,
+    "unit": "wipes",
+    "attributes": {
+     "type": "alcohol-free"
+    },
+    "price_cad": 11.56,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 3,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 189
+ },
+ "seconds": 1.1
+}

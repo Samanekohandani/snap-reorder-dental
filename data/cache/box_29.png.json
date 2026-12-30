@@ -1,0 +1,82 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "BrightGuard",
+    "category": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "blue",
+     "size": "S"
+    },
+    "boxes_visible": 1,
+    "pack_size": 100,
+    "product_code": "BR-64127",
+    "confidence": "high",
+    "evidence": "BRIGHTGUARD / Latex exam gloves / blue, powder-free / size S / 100 gloves / BR-64127",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1026",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same material: latex, color: blue, size: S.",
+    "options": [
+     {
+      "sku": "SKU-1025",
+      "brand": "Clinix",
+      "name": "Clinix latex exam gloves, blue, powder-free, size S",
+      "pack_size": 100,
+      "price_cad": 10.19,
+      "in_stock": true,
+      "attributes": {
+       "material": "latex",
+       "color": "blue",
+       "size": "S"
+      }
+     },
+     {
+      "sku": "SKU-1028",
+      "brand": "Medivo",
+      "name": "Medivo latex exam gloves, blue, powder-free, size S",
+      "pack_size": 200,
+      "price_cad": 19.19,
+      "in_stock": true,
+      "attributes": {
+       "material": "latex",
+       "color": "blue",
+       "size": "S"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1026",
+    "brand": "Dentra",
+    "mfr_code": "DE-16175",
+    "category": "gloves",
+    "name": "Dentra latex exam gloves, blue, powder-free, size S",
+    "pack_size": 100,
+    "unit": "gloves",
+    "attributes": {
+     "material": "latex",
+     "color": "blue",
+     "size": "S"
+    },
+    "price_cad": 9.7,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 5,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 197
+ },
+ "seconds": 1.0
+}

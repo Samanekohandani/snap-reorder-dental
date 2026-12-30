@@ -1,0 +1,63 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "MEDIVO",
+    "category": "composite",
+    "attributes": {
+     "shade": "B1"
+    },
+    "pack_size": 1,
+    "product_code": "ME-B2309",
+    "boxes_visible": null,
+    "confidence": "high",
+    "evidence": "\"Universal composite / shade B1, 4 g syringe / 1 syringe\" and barcode code \"ME-B2309\"",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1083",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Same product.",
+    "options": [
+     {
+      "sku": "SKU-1084",
+      "brand": "ProChoice",
+      "name": "ProChoice universal composite, shade B1, 4 g syringe",
+      "pack_size": 1,
+      "price_cad": 43.95,
+      "in_stock": false,
+      "attributes": {
+       "shade": "B1"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1083",
+    "brand": "Medivo",
+    "mfr_code": "ME-82309",
+    "category": "composite",
+    "name": "Medivo universal composite, shade B1, 4 g syringe",
+    "pack_size": 1,
+    "unit": "syringe",
+    "attributes": {
+     "shade": "B1"
+    },
+    "price_cad": 46.6,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 2,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 184
+ },
+ "seconds": 1.0
+}

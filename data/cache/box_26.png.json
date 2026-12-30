@@ -1,0 +1,66 @@
+{
+ "image_quality": "good",
+ "lines": [
+  {
+   "seen": {
+    "brand": "BRIGHTGUARD",
+    "category": "impression",
+    "attributes": {
+     "body": "light body",
+     "set": "regular set"
+    },
+    "boxes_visible": 1,
+    "pack_size": 2,
+    "product_code": "BR-96341",
+    "confidence": "high",
+    "evidence": "VPS impression material, light body, regular set, 50 ml cartridges, 2 cartridges, BR-96341",
+    "_from_text": false
+   },
+   "match": {
+    "sku": "SKU-1088",
+    "method": "attributes",
+    "confidence": "high",
+    "reason": "Not the same brand, but the same body: light body, set: regular set.",
+    "options": [
+     {
+      "sku": "SKU-1087",
+      "brand": "Medivo",
+      "name": "Medivo VPS impression material, light body, regular set, 50 ml cartridges",
+      "pack_size": 2,
+      "price_cad": 41.93,
+      "in_stock": true,
+      "attributes": {
+       "body": "light body",
+       "set": "regular set"
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "product": {
+    "sku": "SKU-1088",
+    "brand": "ProChoice",
+    "mfr_code": "PR-56357",
+    "category": "impression",
+    "name": "ProChoice VPS impression material, light body, regular set, 50 ml cartridges",
+    "pack_size": 2,
+    "unit": "cartridges",
+    "attributes": {
+     "body": "light body",
+     "set": "regular set"
+    },
+    "price_cad": 39.0,
+    "in_stock": true,
+    "in_stock_alternative": ""
+   },
+   "alternative": null,
+   "quantity": 3,
+   "quantity_note": "suggested default, please adjust"
+  }
+ ],
+ "usage": {
+  "input_tokens": 2680,
+  "output_tokens": 189
+ },
+ "seconds": 1.3
+}
