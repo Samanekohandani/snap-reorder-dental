@@ -10,3 +10,6 @@ venv/
 data/orders/
 # old duplicate copy from the first unzip
 snap-reorder-dental/
+# files saved by the Claude app (personal documents)
+Claude outputs/
+*.docx

@@ -221,7 +221,17 @@ else:
             st.caption("Other brands are a sign of purchases made elsewhere: a conversion opportunity for sales.")
             b = brands.assign(owner=brands["ours"].map({True: "Our catalog brand", False: "Other brand"})) \
                       .groupby(["brand", "owner"]).size().reset_index(name="times").sort_values("times", ascending=False)
-            st.bar_chart(b, x="brand", y="times", color="owner", horizontal=True)
+            import altair as alt
+            chart = (alt.Chart(b).mark_bar()
+                     .encode(y=alt.Y("brand:N", sort="-x", title=None),
+                             x=alt.X("times:Q", title="Times photographed", axis=alt.Axis(tickMinStep=1, format="d")),
+                             color=alt.Color("owner:N", title=None,
+                                             scale=alt.Scale(domain=["Other brand", "Our catalog brand"],
+                                                             range=["#D9822B", "#4C78A8"]),
+                                             legend=alt.Legend(orient="top")),
+                             tooltip=["brand", "owner", "times"])
+                     .properties(height=max(120, 32 * b["brand"].nunique())))
+            st.altair_chart(chart, width="stretch")  # static: no zoom or pan with the mouse
 
         un = log[log.kind == "unmatched"]
         if not un.empty:
