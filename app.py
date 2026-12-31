@@ -221,17 +221,16 @@ else:
             st.caption("Other brands are a sign of purchases made elsewhere: a conversion opportunity for sales.")
             b = brands.assign(owner=brands["ours"].map({True: "Our catalog brand", False: "Other brand"})) \
                       .groupby(["brand", "owner"]).size().reset_index(name="times").sort_values("times", ascending=False)
-            import altair as alt
-            chart = (alt.Chart(b).mark_bar()
-                     .encode(y=alt.Y("brand:N", sort="-x", title=None),
-                             x=alt.X("times:Q", title="Times photographed", axis=alt.Axis(tickMinStep=1, format="d")),
-                             color=alt.Color("owner:N", title=None,
-                                             scale=alt.Scale(domain=["Other brand", "Our catalog brand"],
-                                                             range=["#D9822B", "#4C78A8"]),
-                                             legend=alt.Legend(orient="top")),
-                             tooltip=["brand", "owner", "times"])
-                     .properties(height=max(120, 32 * b["brand"].nunique())))
-            st.altair_chart(chart, width="stretch")  # static: no zoom or pan with the mouse
+            import plotly.express as px
+            b = b.sort_values("times")
+            fig = px.bar(b, x="times", y="brand", color="owner", orientation="h",
+                         color_discrete_map={"Other brand": "#D9822B", "Our catalog brand": "#4C78A8"},
+                         labels={"times": "Times photographed", "brand": "", "owner": ""})
+            fig.update_layout(height=120 + 40 * b["brand"].nunique(), margin=dict(l=10, r=10, t=30, b=10),
+                              legend=dict(orientation="h", y=1.15, x=0), dragmode=False, bargap=0.35)
+            fig.update_xaxes(dtick=1, fixedrange=True)
+            fig.update_yaxes(fixedrange=True, categoryorder="total ascending")
+            st.plotly_chart(fig, config={"displayModeBar": False, "scrollZoom": False})  # static: no zoom or pan
 
         un = log[log.kind == "unmatched"]
         if not un.empty:
